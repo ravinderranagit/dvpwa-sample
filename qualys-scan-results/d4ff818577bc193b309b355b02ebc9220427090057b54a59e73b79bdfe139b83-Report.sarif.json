@@ -1,0 +1,1127 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/main/sarif-2.1/schema/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "fullName": "Qualys CLI Scanner",
+          "informationUri": "http://www.qualys.com",
+          "name": "qscanner",
+          "rules": [
+            {
+              "id": "502475",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for zlib"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2022-37434"
+                ],
+                "cvss3Info": {
+                  "baseScore": "9.8",
+                  "temporalScore": "8.8"
+                },
+                "cvssInfo": {
+                  "baseScore": "5.4",
+                  "temporalScore": "4.3",
+                  "accessVector": "Adjacent Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Mon, 08 Aug 2022 13:04:29 +0000",
+                "qds": "75",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "highLateralMovement": true,
+                  "publicExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1445 days"
+              }
+            },
+            {
+              "id": "502652",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2022-4304",
+                  "CVE-2022-4450",
+                  "CVE-2023-0215",
+                  "CVE-2023-0286"
+                ],
+                "cvss3Info": {
+                  "baseScore": "7.5",
+                  "temporalScore": "6.5"
+                },
+                "cvssInfo": {
+                  "baseScore": "5.4",
+                  "temporalScore": "4.0",
+                  "accessVector": "Adjacent Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Wed, 08 Feb 2023 12:25:22 +0000",
+                "qds": "75",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "highLateralMovement": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1262 days"
+              }
+            },
+            {
+              "id": "501355",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for apk-tools"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 5,
+                "cve-ids": [
+                  "CVE-2021-36159"
+                ],
+                "cvss3Info": {
+                  "baseScore": "9.1",
+                  "temporalScore": "8.2"
+                },
+                "cvssInfo": {
+                  "baseScore": "6.4",
+                  "temporalScore": "5.0",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Thu, 16 Jun 2022 12:55:25 +0000",
+                "qds": "72",
+                "risk": 50,
+                "severity": 5,
+                "threatIntel": {
+                  "easyExploit": true,
+                  "publicExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1499 days"
+              }
+            },
+            {
+              "id": "500499",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 5,
+                "cve-ids": [
+                  "CVE-2021-3711",
+                  "CVE-2021-3712"
+                ],
+                "cvss3Info": {
+                  "baseScore": "9.8",
+                  "temporalScore": "8.5"
+                },
+                "cvssInfo": {
+                  "baseScore": "7.5",
+                  "temporalScore": "5.5",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:26:59 +0000",
+                "publishedDate": "Mon, 06 Jun 2022 13:15:34 +0000",
+                "qds": "65",
+                "risk": 50,
+                "severity": 5,
+                "threatIntel": {
+                  "easyExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1508 days"
+              }
+            },
+            {
+              "id": "501736",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for busybox"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 5,
+                "cve-ids": [
+                  "CVE-2022-28391"
+                ],
+                "cvss3Info": {
+                  "baseScore": "8.8",
+                  "temporalScore": "7.9"
+                },
+                "cvssInfo": {
+                  "baseScore": "6.8",
+                  "temporalScore": "5.3",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Mon, 27 Jun 2022 13:19:35 +0000",
+                "qds": "42",
+                "risk": 50,
+                "severity": 5,
+                "threatIntel": {
+                  "publicExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1487 days"
+              }
+            },
+            {
+              "id": "500831",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for zlib"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2018-25032"
+                ],
+                "cvss3Info": {
+                  "baseScore": "7.5",
+                  "temporalScore": "6.7"
+                },
+                "cvssInfo": {
+                  "baseScore": "5.0",
+                  "temporalScore": "3.9",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Wed, 29 Jun 2022 13:18:16 +0000",
+                "qds": "42",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "easyExploit": true,
+                  "publicExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1485 days"
+              }
+            },
+            {
+              "id": "500500",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2022-0778"
+                ],
+                "cvss3Info": {
+                  "baseScore": "7.5",
+                  "temporalScore": "6.7"
+                },
+                "cvssInfo": {
+                  "baseScore": "5.0",
+                  "temporalScore": "3.9",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Mon, 06 Jun 2022 13:15:34 +0000",
+                "qds": "42",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "easyExploit": true,
+                  "publicExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1508 days"
+              }
+            },
+            {
+              "id": "501733",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for busybox"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 3,
+                "cve-ids": [
+                  "CVE-2021-42374"
+                ],
+                "cvss3Info": {
+                  "baseScore": "5.3",
+                  "temporalScore": "4.8"
+                },
+                "cvssInfo": {
+                  "baseScore": "3.3",
+                  "temporalScore": "2.6",
+                  "accessVector": "Local"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Mon, 27 Jun 2022 13:19:35 +0000",
+                "qds": "37",
+                "risk": 30,
+                "severity": 3,
+                "threatIntel": {
+                  "publicExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1487 days"
+              }
+            },
+            {
+              "id": "501735",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for busybox"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2021-42378",
+                  "CVE-2021-42379",
+                  "CVE-2021-42380",
+                  "CVE-2021-42381",
+                  "CVE-2021-42382",
+                  "CVE-2021-42383",
+                  "CVE-2021-42384",
+                  "CVE-2021-42385",
+                  "CVE-2021-42386"
+                ],
+                "cvss3Info": {
+                  "baseScore": "7.2",
+                  "temporalScore": "6.3"
+                },
+                "cvssInfo": {
+                  "baseScore": "6.5",
+                  "temporalScore": "4.8",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Mon, 27 Jun 2022 13:19:35 +0000",
+                "qds": "35",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "easyExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1487 days"
+              }
+            },
+            {
+              "id": "502681",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2023-0464"
+                ],
+                "cvss3Info": {
+                  "baseScore": "7.5",
+                  "temporalScore": "6.5"
+                },
+                "cvssInfo": {
+                  "baseScore": "5.4",
+                  "temporalScore": "4.0",
+                  "accessVector": "Adjacent Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Thu, 23 Mar 2023 13:35:47 +0000",
+                "qds": "35",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "highLateralMovement": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1218 days"
+              }
+            },
+            {
+              "id": "502413",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2022-2097"
+                ],
+                "cvss3Info": {
+                  "baseScore": "5.3",
+                  "temporalScore": "4.6"
+                },
+                "cvssInfo": {
+                  "baseScore": "5.0",
+                  "temporalScore": "3.7",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Wed, 06 Jul 2022 12:49:02 +0000",
+                "qds": "30",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "easyExploit": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1479 days"
+              }
+            },
+            {
+              "id": "502694",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 4,
+                "cve-ids": [
+                  "CVE-2023-0465"
+                ],
+                "cvss3Info": {
+                  "baseScore": "5.3",
+                  "temporalScore": "4.6"
+                },
+                "cvssInfo": {
+                  "baseScore": "5.4",
+                  "temporalScore": "4.0",
+                  "accessVector": "Adjacent Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Wed, 29 Mar 2023 13:16:41 +0000",
+                "qds": "30",
+                "risk": 40,
+                "severity": 4,
+                "threatIntel": {
+                  "highLateralMovement": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1212 days"
+              }
+            },
+            {
+              "id": "501734",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "Alpine Linux Security Update for busybox"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Alpine Linux",
+                "customerSeverity": 3,
+                "cve-ids": [
+                  "CVE-2021-42375"
+                ],
+                "cvss3Info": {
+                  "baseScore": "5.5",
+                  "temporalScore": "4.8"
+                },
+                "cvssInfo": {
+                  "baseScore": "1.9",
+                  "temporalScore": "1.4",
+                  "accessVector": "Local"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Mon, 27 Jun 2022 13:19:35 +0000",
+                "qds": "30",
+                "risk": 30,
+                "severity": 3,
+                "threatIntel": {},
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "1487 days"
+              }
+            },
+            {
+              "id": "106167",
+              "name": "Vulnerability",
+              "shortDescription": {
+                "text": "EOL/Obsolete Operating System: Alpine Linux Version 3.14 Detected"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "category": "Security Policy",
+                "customerSeverity": 5,
+                "cve-ids": [],
+                "cvss3Info": {
+                  "baseScore": "8.8",
+                  "temporalScore": "8.1"
+                },
+                "cvssInfo": {
+                  "baseScore": "10.0",
+                  "temporalScore": "8.5",
+                  "accessVector": "Network"
+                },
+                "firstFound": "Thu, 04 Jun 2026 09:46:08 +0000",
+                "lastFound": "Wed, 10 Jun 2026 10:27:00 +0000",
+                "publishedDate": "Thu, 16 Nov 2023 13:25:35 +0000",
+                "qds": "-",
+                "risk": 50,
+                "severity": 5,
+                "threatIntel": {
+                  "denialOfService": true,
+                  "easyExploit": true,
+                  "highDataLoss": true,
+                  "highLateralMovement": true,
+                  "noPatch": true
+                },
+                "type": "CONFIRMED",
+                "vulnerabilityAge": "980 days"
+              }
+            }
+          ],
+          "version": "4.8.0-3"
+        }
+      },
+      "results": [
+        {
+          "properties": {
+            "QID": 502475,
+            "vulnerableSoftware": [
+              {
+                "name": "zlib",
+                "installedVersion": "1.2.11-r3",
+                "fixedVersion": "1.2.12-r2",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "502475",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for zlib"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 502652,
+            "vulnerableSoftware": [
+              {
+                "name": "libssl1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1t-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              },
+              {
+                "name": "libcrypto1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1t-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "502652",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 501355,
+            "vulnerableSoftware": [
+              {
+                "name": "apk-tools",
+                "installedVersion": "2.12.5-r1",
+                "fixedVersion": "2.12.6-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "501355",
+          "ruleIndex": 2,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for apk-tools"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 500499,
+            "vulnerableSoftware": [
+              {
+                "name": "libssl1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1l-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              },
+              {
+                "name": "libcrypto1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1l-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "500499",
+          "ruleIndex": 3,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 501736,
+            "vulnerableSoftware": [
+              {
+                "name": "busybox",
+                "installedVersion": "1.33.1-r2",
+                "fixedVersion": "1.33.1-r7",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "501736",
+          "ruleIndex": 4,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for busybox"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 500831,
+            "vulnerableSoftware": [
+              {
+                "name": "zlib",
+                "installedVersion": "1.2.11-r3",
+                "fixedVersion": "1.2.12-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "500831",
+          "ruleIndex": 5,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for zlib"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 500500,
+            "vulnerableSoftware": [
+              {
+                "name": "libssl1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1n-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              },
+              {
+                "name": "libcrypto1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1n-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "500500",
+          "ruleIndex": 6,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 501733,
+            "vulnerableSoftware": [
+              {
+                "name": "busybox",
+                "installedVersion": "1.33.1-r2",
+                "fixedVersion": "1.33.1-r4",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "501733",
+          "ruleIndex": 7,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for busybox"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 501735,
+            "vulnerableSoftware": [
+              {
+                "name": "busybox",
+                "installedVersion": "1.33.1-r2",
+                "fixedVersion": "1.33.1-r6",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "501735",
+          "ruleIndex": 8,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for busybox"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 502681,
+            "vulnerableSoftware": [
+              {
+                "name": "libssl1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1t-r1",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              },
+              {
+                "name": "libcrypto1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1t-r1",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "502681",
+          "ruleIndex": 9,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 502413,
+            "vulnerableSoftware": [
+              {
+                "name": "libssl1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1q-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              },
+              {
+                "name": "libcrypto1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1q-r0",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "502413",
+          "ruleIndex": 10,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 502694,
+            "vulnerableSoftware": [
+              {
+                "name": "libssl1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1t-r2",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              },
+              {
+                "name": "libcrypto1.1",
+                "installedVersion": "1.1.1k-r0",
+                "fixedVersion": "1.1.1t-r2",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "502694",
+          "ruleIndex": 11,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 501734,
+            "vulnerableSoftware": [
+              {
+                "name": "busybox",
+                "installedVersion": "1.33.1-r2",
+                "fixedVersion": "1.33.1-r5",
+                "layerSHA": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+              }
+            ]
+          },
+          "ruleId": "501734",
+          "ruleIndex": 12,
+          "level": "error",
+          "message": {
+            "text": "Alpine Linux Security Update for busybox"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "QID": 106167,
+            "vulnerableSoftware": null
+          },
+          "ruleId": "106167",
+          "ruleIndex": 13,
+          "level": "error",
+          "message": {
+            "text": "EOL/Obsolete Operating System: Alpine Linux Version 3.14 Detected"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "OS"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 1
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "properties": {
+        "architecture": "amd64",
+        "imageID": "sha256:d4ff818577bc193b309b355b02ebc9220427090057b54a59e73b79bdfe139b83",
+        "layerInfo": [
+          {
+            "LayerNum": 1,
+            "LayerContentHash": "72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf",
+            "Command": "ADD file:f278386b0cef68136129f5f58c52445590a417b624d62bca158d4dc926c340df in / ",
+            "CreatedAt": 1623795577
+          },
+          {
+            "LayerNum": 2,
+            "IsEmpty": true,
+            "Command": "CMD [\"/bin/sh\"]",
+            "CreatedAt": 1623795577
+          }
+        ],
+        "layers": [
+          "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+        ],
+        "os": "Alpine Linux 3.14.0",
+        "repoTags": [
+          "alpine:3.14.0"
+        ],
+        "scansPerformed": [
+          "metadata",
+          "os",
+          "sca"
+        ]
+      }
+    }
+  ]
+}

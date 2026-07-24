@@ -1,0 +1,980 @@
+{
+    "SchemaVersion": 11,
+    "Inventory": {
+        "SchemaVersion": 10,
+        "QScannerVersion": "4.8.0-3",
+        "ScansPerformed": [
+            {
+                "ScanType": "metadata",
+                "ScanDuration": 120763,
+                "Status": "SUCCESS"
+            },
+            {
+                "ScanType": "os",
+                "Status": "SUCCESS"
+            },
+            {
+                "ScanType": "sca",
+                "Status": "SUCCESS"
+            }
+        ],
+        "Metadata": {
+            "ScanMetadata": {
+                "ScanStartTime": 1784892730067146411,
+                "ScanEndTime": 1784892730076810497,
+                "ScanOptions": {
+                    "ScanTypes": [
+                        "os",
+                        "sca"
+                    ],
+                    "OutputFormats": [
+                        "json"
+                    ],
+                    "ReportFormats": [
+                        "sarif",
+                        "json"
+                    ],
+                    "ExcludeDirs": [],
+                    "ExcludeFiles": [],
+                    "IncludeDirs": {},
+                    "ScanTargetInfo": {},
+                    "ShellCommands": {},
+                    "ExitIfOSNotFound": false,
+                    "ExitIfOSPkgNotFound": false,
+                    "SecretConfigFile": "",
+                    "SecretConfigRefreshDuration": 86400000000000,
+                    "ForceSecretConfigRefresh": false,
+                    "OfflineScan": false,
+                    "SkipJavaDbUpdate": false,
+                    "JavaDbUpdateIntervalInDays": 15,
+                    "ScanTimeout": 300000000000,
+                    "Mode": 30,
+                    "PolicyTags": [],
+                    "CacheType": "local",
+                    "CacheCleanupDurationThreshold": 3888000000000000,
+                    "CacheCleanupFrequency": 604800000000000,
+                    "EnableCacheCleanup": true,
+                    "DisabledSCALanguages": [],
+                    "InputCacheFile": "",
+                    "LimitResourceUsage": false,
+                    "MultiVolume": false,
+                    "MultiPartition": false,
+                    "StorageDriver": "none",
+                    "RegistryUsername": "",
+                    "RegistryPassword": "",
+                    "RegistryToken": "",
+                    "AllowPartialScan": false,
+                    "Platform": "",
+                    "ManifestPath": "",
+                    "DetectionPriority": "precise",
+                    "QDSThreshold": -1,
+                    "FileInsightConfigFile": "",
+                    "WinRegistryConfigFile": "",
+                    "MaskEnvVariables": false,
+                    "ScanWritableLayerOnly": false,
+                    "CollectBuildPipelineMetadata": false
+                },
+                "ScannerVersionHash": {
+                    "metadata": "7457032858b723e69d0654cb823241103911207c",
+                    "os": "35046988d3eca08d6f18ffc90f0fe8630651fc50",
+                    "sca": "64ac1c18d668b8306b78a4e937dd496040092db8"
+                },
+                "ScanConfigHash": {
+                    "metadata": "4851d675fd439cc9709beda967098059bbd30376dde0191a3d53ae96681d3bb0",
+                    "os": "0abdb4428f42e95b5f781a3956f4a6edd11a21ff9446e736061191d07b7a680a",
+                    "sca": "cf76eddd5d9e03681873ad00aa320cef91fb6b4b64aab20470be175ea546cb24"
+                }
+            },
+            "HostMetadata": {
+                "InvocationId": "d8655cf4-4d49-42c3-9fae-74e8fe1128b3",
+                "HostIP": "10.82.62.74",
+                "Hostname": "ip-10-82-62-74"
+            },
+            "TargetMetadata": {
+                "AssetType": "CONTAINER_IMAGE",
+                "AssetName": "alpine:3.14.0",
+                "OS": {
+                    "Family": "alpine",
+                    "Name": "Alpine Linux 3.14.0"
+                },
+                "Architecture": "amd64",
+                "ImageMetadata": {
+                    "ImageID": "sha256:d4ff818577bc193b309b355b02ebc9220427090057b54a59e73b79bdfe139b83",
+                    "RepoTags": [
+                        "alpine:3.14.0"
+                    ],
+                    "RepoDigests": [
+                        "alpine@sha256:adab3844f497ab9171f070d4cae4114b5aec565ac772e2f2579405b78be67c96"
+                    ],
+                    "LayerInventory": {
+                        "LayerNumberMap": {
+                            "72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf": 1
+                        },
+                        "LayerInfoList": [
+                            {
+                                "LayerNum": 1,
+                                "LayerContentHash": "72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf",
+                                "Command": "ADD file:f278386b0cef68136129f5f58c52445590a417b624d62bca158d4dc926c340df in / ",
+                                "CreatedAt": 1623795577
+                            },
+                            {
+                                "LayerNum": 2,
+                                "IsEmpty": true,
+                                "Command": "CMD [\"/bin/sh\"]",
+                                "CreatedAt": 1623795577
+                            }
+                        ]
+                    },
+                    "InspectInfo": {
+                        "architecture": "amd64",
+                        "created": "2021-06-15T22:19:37.842991933Z",
+                        "docker_version": "19.03.12",
+                        "history": [
+                            {
+                                "created": "2021-06-15T22:19:37Z",
+                                "created_by": "/bin/sh -c #(nop) ADD file:f278386b0cef68136129f5f58c52445590a417b624d62bca158d4dc926c340df in / "
+                            },
+                            {
+                                "created": "2021-06-15T22:19:37Z",
+                                "created_by": "/bin/sh -c #(nop)  CMD [\"/bin/sh\"]",
+                                "empty_layer": true
+                            }
+                        ],
+                        "os": "linux",
+                        "rootfs": {
+                            "type": "layers",
+                            "diff_ids": [
+                                "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                            ]
+                        },
+                        "config": {
+                            "Cmd": [
+                                "/bin/sh"
+                            ],
+                            "Env": [
+                                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "PackageInfos": [
+            {
+                "Packages": [
+                    {
+                        "ID": "alpine-baselayout@3.2.0-r15",
+                        "Name": "alpine-baselayout",
+                        "Version": "3.2.0-r15",
+                        "SrcName": "alpine-baselayout",
+                        "SrcVersion": "3.2.0-r15",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "GPL-2.0-only"
+                        ],
+                        "BuildTime": 1623328821,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/alpine-baselayout@3.2.0-r15?arch=x86_64\u0026build_time=1623328821\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=alpine-baselayout\u0026src_version=3.2.0-r15"
+                    },
+                    {
+                        "ID": "alpine-keys@2.3-r1",
+                        "Name": "alpine-keys",
+                        "Version": "2.3-r1",
+                        "SrcName": "alpine-keys",
+                        "SrcVersion": "2.3-r1",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "MIT"
+                        ],
+                        "BuildTime": 1623334078,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/alpine-keys@2.3-r1?arch=x86_64\u0026build_time=1623334078\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=alpine-keys\u0026src_version=2.3-r1"
+                    },
+                    {
+                        "ID": "apk-tools@2.12.5-r1",
+                        "Name": "apk-tools",
+                        "Version": "2.12.5-r1",
+                        "SrcName": "apk-tools",
+                        "SrcVersion": "2.12.5-r1",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "GPL-2.0-only"
+                        ],
+                        "BuildTime": 1621500237,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/apk-tools@2.12.5-r1?arch=x86_64\u0026build_time=1621500237\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=apk-tools\u0026src_version=2.12.5-r1"
+                    },
+                    {
+                        "ID": "busybox@1.33.1-r2",
+                        "Name": "busybox",
+                        "Version": "1.33.1-r2",
+                        "SrcName": "busybox",
+                        "SrcVersion": "1.33.1-r2",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "GPL-2.0-only"
+                        ],
+                        "BuildTime": 1623666294,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/busybox@1.33.1-r2?arch=x86_64\u0026build_time=1623666294\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=busybox\u0026src_version=1.33.1-r2"
+                    },
+                    {
+                        "ID": "ca-certificates-bundle@20191127-r5",
+                        "Name": "ca-certificates-bundle",
+                        "Version": "20191127-r5",
+                        "SrcName": "ca-certificates",
+                        "SrcVersion": "20191127-r5",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "MPL-2.0",
+                            "MIT"
+                        ],
+                        "BuildTime": 1603630651,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/ca-certificates-bundle@20191127-r5?arch=x86_64\u0026build_time=1603630651\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=ca-certificates\u0026src_version=20191127-r5"
+                    },
+                    {
+                        "ID": "libc-utils@0.7.2-r3",
+                        "Name": "libc-utils",
+                        "Version": "0.7.2-r3",
+                        "SrcName": "libc-dev",
+                        "SrcVersion": "0.7.2-r3",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "BSD-2-Clause",
+                            "BSD-3-Clause"
+                        ],
+                        "BuildTime": 1585632275,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/libc-utils@0.7.2-r3?arch=x86_64\u0026build_time=1585632275\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=libc-dev\u0026src_version=0.7.2-r3"
+                    },
+                    {
+                        "ID": "libcrypto1.1@1.1.1k-r0",
+                        "Name": "libcrypto1.1",
+                        "Version": "1.1.1k-r0",
+                        "SrcName": "openssl",
+                        "SrcVersion": "1.1.1k-r0",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "OpenSSL"
+                        ],
+                        "BuildTime": 1616681373,
+                        "Maintainer": "Timo Teras \u003ctimo.teras@iki.fi\u003e",
+                        "PURL": "pkg:apk/alpine/libcrypto1.1@1.1.1k-r0?arch=x86_64\u0026build_time=1616681373\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Timo+Teras+%3Ctimo.teras%40iki.fi%3E\u0026src_name=openssl\u0026src_version=1.1.1k-r0"
+                    },
+                    {
+                        "ID": "libretls@3.3.3-r0",
+                        "Name": "libretls",
+                        "Version": "3.3.3-r0",
+                        "SrcName": "libretls",
+                        "SrcVersion": "3.3.3-r0",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "ISC",
+                            "BSD-3-Clause",
+                            "MIT"
+                        ],
+                        "BuildTime": 1620880797,
+                        "Maintainer": "Ariadne Conill \u003cariadne@dereferenced.org\u003e",
+                        "PURL": "pkg:apk/alpine/libretls@3.3.3-r0?arch=x86_64\u0026build_time=1620880797\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Ariadne+Conill+%3Cariadne%40dereferenced.org%3E\u0026src_name=libretls\u0026src_version=3.3.3-r0"
+                    },
+                    {
+                        "ID": "libssl1.1@1.1.1k-r0",
+                        "Name": "libssl1.1",
+                        "Version": "1.1.1k-r0",
+                        "SrcName": "openssl",
+                        "SrcVersion": "1.1.1k-r0",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "OpenSSL"
+                        ],
+                        "BuildTime": 1616681373,
+                        "Maintainer": "Timo Teras \u003ctimo.teras@iki.fi\u003e",
+                        "PURL": "pkg:apk/alpine/libssl1.1@1.1.1k-r0?arch=x86_64\u0026build_time=1616681373\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Timo+Teras+%3Ctimo.teras%40iki.fi%3E\u0026src_name=openssl\u0026src_version=1.1.1k-r0"
+                    },
+                    {
+                        "ID": "musl@1.2.2-r3",
+                        "Name": "musl",
+                        "Version": "1.2.2-r3",
+                        "SrcName": "musl",
+                        "SrcVersion": "1.2.2-r3",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "MIT"
+                        ],
+                        "BuildTime": 1620570927,
+                        "Maintainer": "Timo Teräs \u003ctimo.teras@iki.fi\u003e",
+                        "PURL": "pkg:apk/alpine/musl@1.2.2-r3?arch=x86_64\u0026build_time=1620570927\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Timo+Ter%C3%A4s+%3Ctimo.teras%40iki.fi%3E\u0026src_name=musl\u0026src_version=1.2.2-r3"
+                    },
+                    {
+                        "ID": "musl-utils@1.2.2-r3",
+                        "Name": "musl-utils",
+                        "Version": "1.2.2-r3",
+                        "SrcName": "musl",
+                        "SrcVersion": "1.2.2-r3",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "MIT",
+                            "BSD-3-Clause",
+                            "GPL-2.0-or-later"
+                        ],
+                        "BuildTime": 1620570927,
+                        "Maintainer": "Timo Teräs \u003ctimo.teras@iki.fi\u003e",
+                        "PURL": "pkg:apk/alpine/musl-utils@1.2.2-r3?arch=x86_64\u0026build_time=1620570927\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Timo+Ter%C3%A4s+%3Ctimo.teras%40iki.fi%3E\u0026src_name=musl\u0026src_version=1.2.2-r3"
+                    },
+                    {
+                        "ID": "scanelf@1.3.2-r0",
+                        "Name": "scanelf",
+                        "Version": "1.3.2-r0",
+                        "SrcName": "pax-utils",
+                        "SrcVersion": "1.3.2-r0",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "GPL-2.0-only"
+                        ],
+                        "BuildTime": 1623399071,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/scanelf@1.3.2-r0?arch=x86_64\u0026build_time=1623399071\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=pax-utils\u0026src_version=1.3.2-r0"
+                    },
+                    {
+                        "ID": "ssl_client@1.33.1-r2",
+                        "Name": "ssl_client",
+                        "Version": "1.33.1-r2",
+                        "SrcName": "busybox",
+                        "SrcVersion": "1.33.1-r2",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "GPL-2.0-only"
+                        ],
+                        "BuildTime": 1623666294,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/ssl_client@1.33.1-r2?arch=x86_64\u0026build_time=1623666294\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=busybox\u0026src_version=1.33.1-r2"
+                    },
+                    {
+                        "ID": "zlib@1.2.11-r3",
+                        "Name": "zlib",
+                        "Version": "1.2.11-r3",
+                        "SrcName": "zlib",
+                        "SrcVersion": "1.2.11-r3",
+                        "Arch": "x86_64",
+                        "Layer": {
+                            "Digest": "sha256:5843afab387455b37944e709ee8c78d7520df80f8d01cf7f861aae63beeddb6b",
+                            "DiffID": "sha256:72e830a4dff5f0d5225cdc0a320e85ab1ce06ea5673acfe8d83a7645cbd0e9cf"
+                        },
+                        "Licenses": [
+                            "Zlib"
+                        ],
+                        "BuildTime": 1566810043,
+                        "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
+                        "PURL": "pkg:apk/alpine/zlib@1.2.11-r3?arch=x86_64\u0026build_time=1566810043\u0026distro=Alpine+Linux+3.14.0\u0026maintainer=Natanael+Copa+%3Cncopa%40alpinelinux.org%3E\u0026src_name=zlib\u0026src_version=1.2.11-r3"
+                    }
+                ]
+            }
+        ],
+        "SCAData": {
+            "LanguagesDetected": {},
+            "Applications": []
+        }
+    },
+    "VulnerabilityReport": {
+        "Status": "14 vulnerabilities found!",
+        "details": [
+            {
+                "title": "Alpine Linux Security Update for zlib",
+                "qid": 502475,
+                "cveids": [
+                    "CVE-2022-37434"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.3",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "9.8",
+                    "temporalScore": "8.8"
+                },
+                "qdsScore": 75,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "zlib",
+                        "version": "1.2.11-r3",
+                        "fixVersion": "1.2.12-r2"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368151",
+                "lastFound": "1781087220518",
+                "published": 1659963869000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)",
+                "qid": 502652,
+                "cveids": [
+                    "CVE-2022-4304",
+                    "CVE-2022-4450",
+                    "CVE-2023-0215",
+                    "CVE-2023-0286"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 75,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "libssl1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1t-r0"
+                    },
+                    {
+                        "name": "libcrypto1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1t-r0"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368158",
+                "lastFound": "1781087220520",
+                "published": 1675859122000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for apk-tools",
+                "qid": 501355,
+                "cveids": [
+                    "CVE-2021-36159"
+                ],
+                "cvssInfo": {
+                    "baseScore": "6.4",
+                    "temporalScore": "5.0",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "9.1",
+                    "temporalScore": "8.2"
+                },
+                "qdsScore": 72,
+                "severity": 5,
+                "customerSeverity": 5,
+                "risk": 50,
+                "software": [
+                    {
+                        "name": "apk-tools",
+                        "version": "2.12.5-r1",
+                        "fixVersion": "2.12.6-r0"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368053",
+                "lastFound": "1781087220004",
+                "published": 1655384125000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true,
+                    "publicExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)",
+                "qid": 500499,
+                "cveids": [
+                    "CVE-2021-3711",
+                    "CVE-2021-3712"
+                ],
+                "cvssInfo": {
+                    "baseScore": "7.5",
+                    "temporalScore": "5.5",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "9.8",
+                    "temporalScore": "8.5"
+                },
+                "qdsScore": 65,
+                "severity": 5,
+                "customerSeverity": 5,
+                "risk": 50,
+                "software": [
+                    {
+                        "name": "libssl1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1l-r0"
+                    },
+                    {
+                        "name": "libcrypto1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1l-r0"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368038",
+                "lastFound": "1781087219999",
+                "published": 1654521334000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for busybox",
+                "qid": 501736,
+                "cveids": [
+                    "CVE-2022-28391"
+                ],
+                "cvssInfo": {
+                    "baseScore": "6.8",
+                    "temporalScore": "5.3",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "8.8",
+                    "temporalScore": "7.9"
+                },
+                "qdsScore": 42,
+                "severity": 5,
+                "customerSeverity": 5,
+                "risk": 50,
+                "software": [
+                    {
+                        "name": "busybox",
+                        "version": "1.33.1-r2",
+                        "fixVersion": "1.33.1-r7"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368103",
+                "lastFound": "1781087220346",
+                "published": 1656335975000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "publicExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for zlib",
+                "qid": 500831,
+                "cveids": [
+                    "CVE-2018-25032"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.0",
+                    "temporalScore": "3.9",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.7"
+                },
+                "qdsScore": 42,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "zlib",
+                        "version": "1.2.11-r3",
+                        "fixVersion": "1.2.12-r0"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368051",
+                "lastFound": "1781087220003",
+                "published": 1656508696000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true,
+                    "publicExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)",
+                "qid": 500500,
+                "cveids": [
+                    "CVE-2022-0778"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.0",
+                    "temporalScore": "3.9",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.7"
+                },
+                "qdsScore": 42,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "libssl1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1n-r0"
+                    },
+                    {
+                        "name": "libcrypto1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1n-r0"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368049",
+                "lastFound": "1781087220001",
+                "published": 1654521334000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true,
+                    "publicExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for busybox",
+                "qid": 501733,
+                "cveids": [
+                    "CVE-2021-42374"
+                ],
+                "cvssInfo": {
+                    "baseScore": "3.3",
+                    "temporalScore": "2.6",
+                    "accessVector": "Local"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.8"
+                },
+                "qdsScore": 37,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "busybox",
+                        "version": "1.33.1-r2",
+                        "fixVersion": "1.33.1-r4"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368085",
+                "lastFound": "1781087220256",
+                "published": 1656335975000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "publicExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for busybox",
+                "qid": 501735,
+                "cveids": [
+                    "CVE-2021-42378",
+                    "CVE-2021-42379",
+                    "CVE-2021-42380",
+                    "CVE-2021-42381",
+                    "CVE-2021-42382",
+                    "CVE-2021-42383",
+                    "CVE-2021-42384",
+                    "CVE-2021-42385",
+                    "CVE-2021-42386"
+                ],
+                "cvssInfo": {
+                    "baseScore": "6.5",
+                    "temporalScore": "4.8",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.2",
+                    "temporalScore": "6.3"
+                },
+                "qdsScore": 35,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "busybox",
+                        "version": "1.33.1-r2",
+                        "fixVersion": "1.33.1-r6"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368090",
+                "lastFound": "1781087220344",
+                "published": 1656335975000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)",
+                "qid": 502681,
+                "cveids": [
+                    "CVE-2023-0464"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 35,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "libssl1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1t-r1"
+                    },
+                    {
+                        "name": "libcrypto1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1t-r1"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368203",
+                "lastFound": "1781087220645",
+                "published": 1679578547000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)",
+                "qid": 502413,
+                "cveids": [
+                    "CVE-2022-2097"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.0",
+                    "temporalScore": "3.7",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 30,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "libssl1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1q-r0"
+                    },
+                    {
+                        "name": "libcrypto1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1q-r0"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368144",
+                "lastFound": "1781087220514",
+                "published": 1657111742000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for Open Secure Sockets Layer (OpenSSL)",
+                "qid": 502694,
+                "cveids": [
+                    "CVE-2023-0465"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 30,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "libssl1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1t-r2"
+                    },
+                    {
+                        "name": "libcrypto1.1",
+                        "version": "1.1.1k-r0",
+                        "fixVersion": "1.1.1t-r2"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368261",
+                "lastFound": "1781087220776",
+                "published": 1680095801000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                }
+            },
+            {
+                "title": "Alpine Linux Security Update for busybox",
+                "qid": 501734,
+                "cveids": [
+                    "CVE-2021-42375"
+                ],
+                "cvssInfo": {
+                    "baseScore": "1.9",
+                    "temporalScore": "1.4",
+                    "accessVector": "Local"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.5",
+                    "temporalScore": "4.8"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "busybox",
+                        "version": "1.33.1-r2",
+                        "fixVersion": "1.33.1-r5"
+                    }
+                ],
+                "category": "Alpine Linux",
+                "firstFound": "1780566368088",
+                "lastFound": "1781087220342",
+                "published": 1656335975000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {}
+            },
+            {
+                "title": "EOL/Obsolete Operating System: Alpine Linux Version 3.14 Detected",
+                "qid": 106167,
+                "cvssInfo": {
+                    "baseScore": "10.0",
+                    "temporalScore": "8.5",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "8.8",
+                    "temporalScore": "8.1"
+                },
+                "severity": 5,
+                "customerSeverity": 5,
+                "risk": 50,
+                "category": "Security Policy",
+                "firstFound": "1780566368263",
+                "lastFound": "1781087220778",
+                "published": 1700141135000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "denialOfService": true,
+                    "easyExploit": true,
+                    "highDataLoss": true,
+                    "highLateralMovement": true,
+                    "noPatch": true
+                }
+            }
+        ],
+        "vulnSummary": {
+            "confirmed": {
+                "sev3Count": 2,
+                "sev4Count": 8,
+                "sev5Count": 4
+            },
+            "potential": {},
+            "patchAvailability": {
+                "confirmed": {
+                    "sev3Count": 2,
+                    "sev4Count": 8,
+                    "sev5Count": 3
+                },
+                "potential": {}
+            }
+        }
+    },
+    "PolicyEvaluation": {}
+}
