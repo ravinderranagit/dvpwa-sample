@@ -1,0 +1,257 @@
+{
+    "SchemaVersion": 10,
+    "ScansPerformed": [
+        {
+            "ScanType": "metadata",
+            "ScanDuration": 583626,
+            "Status": "SUCCESS"
+        },
+        {
+            "ScanType": "os",
+            "ScanDuration": 625922,
+            "Status": "SUCCESS"
+        },
+        {
+            "ScanType": "sca",
+            "Status": "SUCCESS"
+        },
+        {
+            "ScanType": "fileinsight",
+            "Status": "SUCCESS"
+        }
+    ],
+    "ScannerInfo": {
+        "ScannerType": "qscanner",
+        "ScannerVersion": "dev-0",
+        "InvocationID": "c33f8abb-c3df-4d52-bec6-053d2501cc0d"
+    },
+    "Metadata": {
+        "ScanMetadata": {
+            "ScanStartTime": 1785148523548103618,
+            "ScanEndTime": 1785148523551903325,
+            "ScanOptions": {
+                "scan_types": [
+                    "os",
+                    "sca",
+                    "fileinsight"
+                ],
+                "output_formats": [
+                    "db",
+                    "json",
+                    "spdx"
+                ],
+                "report_formats": [
+                    "json"
+                ],
+                "secret_config_refresh_duration": 86400000000000,
+                "java_db_update_interval_in_days": 15,
+                "scan_timeout": 300000000000,
+                "mode": 30,
+                "cache_type": "none",
+                "storage_driver": "none",
+                "detection_priority": "precise",
+                "qds_threshold": -1
+            },
+            "ScannerVersionHash": {
+                "fileinsight": "27115f6527170e7f6596d798511a91694ed8e938",
+                "metadata": "7457032858b723e69d0654cb823241103911207c",
+                "os": "c81e072f96935c4f584f59ad7121c858e1f7b5a5",
+                "sca": "c1cd599fe7c63bc1e91f9470666c2f0a823cb74b"
+            },
+            "ScanConfigHash": {
+                "fileinsight": "8fb21b5cd41700c2a343bd52ddc18f87f6754f3cfb8176b7b69f648a84926eca",
+                "metadata": "4851d675fd439cc9709beda967098059bbd30376dde0191a3d53ae96681d3bb0",
+                "os": "314663b276ea93c7bb5f091343f76fed0e122190cbcecd60615e1863d5727962",
+                "sca": "9fa6bf01d9e7428182c929b048d7dce1b7b1e74420f85c7ccaf37459b2535384"
+            }
+        },
+        "HostMetadata": {
+            "HostIP": "10.82.62.74",
+            "Hostname": "ip-10-82-62-74"
+        },
+        "TargetMetadata": {
+            "AssetType": "CODE",
+            "AssetName": "/var/lib/jenkins/workspace/dvwa-patch-pipeline",
+            "ImageMetadata": {
+                "ImageID": "sha256:75e8fb94c934e29170dcadc562828cd710447511457e382e330e451778f7e76f",
+                "RepoTags": [
+                    "github.com/ravinderranagit/dvpwa-sample.git:fix/master_security_fixes_by_qualys_116:a1d8f89fac2e57093189853c6527c2b01fc1d9c1"
+                ],
+                "LayerInventory": {
+                    "LayerNumberMap": {
+                        "bb927e7b4ee3566f5101f3068a9b2cf14e928aee2d78cb82c0beed5bf6192ec8": 1
+                    },
+                    "LayerInfoList": [
+                        {
+                            "LayerNum": 1,
+                            "LayerContentHash": "bb927e7b4ee3566f5101f3068a9b2cf14e928aee2d78cb82c0beed5bf6192ec8",
+                            "Command": "\u003cUNKNOWN\u003e",
+                            "CreatedAt": 1785148523
+                        }
+                    ]
+                },
+                "InspectInfo": {
+                    "architecture": "",
+                    "created": "2026-07-27T10:35:23.548681517Z",
+                    "history": [
+                        {
+                            "created": "2026-07-27T10:35:23.548681517Z"
+                        }
+                    ],
+                    "os": "",
+                    "rootfs": {
+                        "type": "layers",
+                        "diff_ids": [
+                            "sha256:bb927e7b4ee3566f5101f3068a9b2cf14e928aee2d78cb82c0beed5bf6192ec8"
+                        ]
+                    },
+                    "config": {}
+                }
+            },
+            "CodeMetadata": {
+                "ID": "https://github.com/ravinderranagit/dvpwa-sample.git/fix/master_security_fixes_by_qualys_116+dirtyf801ce3d-7b4f-4290-bb8c-d44752a67315",
+                "Source": "local",
+                "RepositoryMetadata": {
+                    "repository": "https://github.com/ravinderranagit/dvpwa-sample.git",
+                    "branch": "fix/master_security_fixes_by_qualys_116",
+                    "isModified": true,
+                    "commits": [
+                        {
+                            "hash": "a1d8f89fac2e57093189853c6527c2b01fc1d9c1",
+                            "message": "Add StandWithUkraine banner",
+                            "timestamp": 1667563020000,
+                            "author": {
+                                "name": "Oleksandr Kovalchuk",
+                                "email": "anxolerd@outlook.com"
+                            },
+                            "isLastCommit": true
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "SCAData": {
+        "LanguagesDetected": {
+            "Python": 4694924710842201511
+        },
+        "Applications": [
+            {
+                "Language": "Python",
+                "Type": "pip",
+                "FilePath": "requirements.txt",
+                "Packages": [
+                    {
+                        "Name": "aiohttp",
+                        "Version": "3.14.1",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/aiohttp@3.14.1#requirements.txt"
+                    },
+                    {
+                        "Name": "aiohttp-jinja2",
+                        "Version": "1.1.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/aiohttp-jinja2@1.1.0#requirements.txt"
+                    },
+                    {
+                        "Name": "aiohttp-session",
+                        "Version": "2.7.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/aiohttp-session@2.7.0#requirements.txt"
+                    },
+                    {
+                        "Name": "aiopg",
+                        "Version": "0.15.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/aiopg@0.15.0#requirements.txt"
+                    },
+                    {
+                        "Name": "aioredis",
+                        "Version": "1.2.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/aioredis@1.2.0#requirements.txt"
+                    },
+                    {
+                        "Name": "async-timeout",
+                        "Version": "3.0.1",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/async-timeout@3.0.1#requirements.txt"
+                    },
+                    {
+                        "Name": "attrs",
+                        "Version": "18.2.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/attrs@18.2.0#requirements.txt"
+                    },
+                    {
+                        "Name": "chardet",
+                        "Version": "3.0.4",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/chardet@3.0.4#requirements.txt"
+                    },
+                    {
+                        "Name": "hiredis",
+                        "Version": "0.3.1",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/hiredis@0.3.1#requirements.txt"
+                    },
+                    {
+                        "Name": "idna",
+                        "Version": "3.15",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/idna@3.15#requirements.txt"
+                    },
+                    {
+                        "Name": "jinja2",
+                        "Version": "3.1.6",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/jinja2@3.1.6#requirements.txt"
+                    },
+                    {
+                        "Name": "markupsafe",
+                        "Version": "1.1.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/markupsafe@1.1.0#requirements.txt"
+                    },
+                    {
+                        "Name": "multidict",
+                        "Version": "4.5.2",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/multidict@4.5.2#requirements.txt"
+                    },
+                    {
+                        "Name": "psycopg2",
+                        "Version": "2.7.6.1",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/psycopg2@2.7.6.1#requirements.txt"
+                    },
+                    {
+                        "Name": "pyyaml",
+                        "Version": "5.4",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/pyyaml@5.4#requirements.txt"
+                    },
+                    {
+                        "Name": "trafaret",
+                        "Version": "1.2.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/trafaret@1.2.0#requirements.txt"
+                    },
+                    {
+                        "Name": "trafaret-config",
+                        "Version": "2.0.2",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/trafaret-config@2.0.2#requirements.txt"
+                    },
+                    {
+                        "Name": "yarl",
+                        "Version": "1.3.0",
+                        "FilePath": "requirements.txt",
+                        "PURL": "pkg:pypi/yarl@1.3.0#requirements.txt"
+                    }
+                ]
+            }
+        ]
+    },
+    "FilesInsight": []
+}
