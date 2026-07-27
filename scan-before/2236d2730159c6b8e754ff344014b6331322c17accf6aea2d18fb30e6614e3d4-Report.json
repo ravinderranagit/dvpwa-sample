@@ -1,0 +1,2219 @@
+{
+    "SchemaVersion": 11,
+    "Inventory": {
+        "SchemaVersion": 10,
+        "ScansPerformed": [
+            {
+                "ScanType": "metadata",
+                "ScanDuration": 138028,
+                "Status": "SUCCESS"
+            },
+            {
+                "ScanType": "os",
+                "ScanDuration": 438128,
+                "Status": "SUCCESS"
+            },
+            {
+                "ScanType": "sca",
+                "Status": "SUCCESS"
+            },
+            {
+                "ScanType": "fileinsight",
+                "Status": "SUCCESS"
+            }
+        ],
+        "ScannerInfo": {
+            "ScannerType": "qscanner",
+            "ScannerVersion": "dev-0",
+            "InvocationID": "273fdd67-5698-48b5-a1d2-ad077be3c8d3"
+        },
+        "Metadata": {
+            "ScanMetadata": {
+                "ScanStartTime": 1785148419517624058,
+                "ScanEndTime": 1785148419520261955,
+                "ScanOptions": {
+                    "scan_types": [
+                        "os",
+                        "sca",
+                        "fileinsight"
+                    ],
+                    "output_formats": [
+                        "db",
+                        "json",
+                        "spdx"
+                    ],
+                    "report_formats": [
+                        "json"
+                    ],
+                    "secret_config_refresh_duration": 86400000000000,
+                    "java_db_update_interval_in_days": 15,
+                    "scan_timeout": 300000000000,
+                    "mode": 30,
+                    "cache_type": "none",
+                    "storage_driver": "none",
+                    "detection_priority": "precise",
+                    "qds_threshold": -1
+                },
+                "ScannerVersionHash": {
+                    "fileinsight": "27115f6527170e7f6596d798511a91694ed8e938",
+                    "metadata": "7457032858b723e69d0654cb823241103911207c",
+                    "os": "c81e072f96935c4f584f59ad7121c858e1f7b5a5",
+                    "sca": "c1cd599fe7c63bc1e91f9470666c2f0a823cb74b"
+                },
+                "ScanConfigHash": {
+                    "fileinsight": "8fb21b5cd41700c2a343bd52ddc18f87f6754f3cfb8176b7b69f648a84926eca",
+                    "metadata": "4851d675fd439cc9709beda967098059bbd30376dde0191a3d53ae96681d3bb0",
+                    "os": "314663b276ea93c7bb5f091343f76fed0e122190cbcecd60615e1863d5727962",
+                    "sca": "9fa6bf01d9e7428182c929b048d7dce1b7b1e74420f85c7ccaf37459b2535384"
+                }
+            },
+            "HostMetadata": {
+                "HostIP": "10.82.62.74",
+                "Hostname": "ip-10-82-62-74"
+            },
+            "TargetMetadata": {
+                "AssetType": "CODE",
+                "AssetName": "/var/lib/jenkins/workspace/dvwa-patch-pipeline",
+                "ImageMetadata": {
+                    "ImageID": "sha256:2236d2730159c6b8e754ff344014b6331322c17accf6aea2d18fb30e6614e3d4",
+                    "RepoTags": [
+                        "github.com/ravinderranagit/dvpwa-sample.git:master:a1d8f89fac2e57093189853c6527c2b01fc1d9c1"
+                    ],
+                    "LayerInventory": {
+                        "LayerNumberMap": {
+                            "6e0885195c3cabc0f5e384ac51f3778bd8fe819f4fe968ea2721fc12d00374d4": 1
+                        },
+                        "LayerInfoList": [
+                            {
+                                "LayerNum": 1,
+                                "LayerContentHash": "6e0885195c3cabc0f5e384ac51f3778bd8fe819f4fe968ea2721fc12d00374d4",
+                                "Command": "\u003cUNKNOWN\u003e",
+                                "CreatedAt": 1785148419
+                            }
+                        ]
+                    },
+                    "InspectInfo": {
+                        "architecture": "",
+                        "created": "2026-07-27T10:33:39.518161087Z",
+                        "history": [
+                            {
+                                "created": "2026-07-27T10:33:39.518161087Z"
+                            }
+                        ],
+                        "os": "",
+                        "rootfs": {
+                            "type": "layers",
+                            "diff_ids": [
+                                "sha256:6e0885195c3cabc0f5e384ac51f3778bd8fe819f4fe968ea2721fc12d00374d4"
+                            ]
+                        },
+                        "config": {}
+                    }
+                },
+                "CodeMetadata": {
+                    "ID": "https://github.com/ravinderranagit/dvpwa-sample.git/master+dirty49a891d1-8ac1-45d3-b743-374fa475341a",
+                    "Source": "local",
+                    "RepositoryMetadata": {
+                        "repository": "https://github.com/ravinderranagit/dvpwa-sample.git",
+                        "branch": "master",
+                        "isModified": true,
+                        "commits": [
+                            {
+                                "hash": "a1d8f89fac2e57093189853c6527c2b01fc1d9c1",
+                                "message": "Add StandWithUkraine banner",
+                                "timestamp": 1667563020000,
+                                "author": {
+                                    "name": "Oleksandr Kovalchuk",
+                                    "email": "anxolerd@outlook.com"
+                                },
+                                "isLastCommit": true
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "SCAData": {
+            "LanguagesDetected": {
+                "Python": 4694924710842201511
+            },
+            "Applications": [
+                {
+                    "Language": "Python",
+                    "Type": "pip",
+                    "FilePath": "requirements.txt",
+                    "Packages": [
+                        {
+                            "Name": "aiohttp",
+                            "Version": "3.5.3",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/aiohttp@3.5.3#requirements.txt"
+                        },
+                        {
+                            "Name": "aiohttp-jinja2",
+                            "Version": "1.1.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/aiohttp-jinja2@1.1.0#requirements.txt"
+                        },
+                        {
+                            "Name": "aiohttp-session",
+                            "Version": "2.7.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/aiohttp-session@2.7.0#requirements.txt"
+                        },
+                        {
+                            "Name": "aiopg",
+                            "Version": "0.15.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/aiopg@0.15.0#requirements.txt"
+                        },
+                        {
+                            "Name": "aioredis",
+                            "Version": "1.2.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/aioredis@1.2.0#requirements.txt"
+                        },
+                        {
+                            "Name": "async-timeout",
+                            "Version": "3.0.1",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/async-timeout@3.0.1#requirements.txt"
+                        },
+                        {
+                            "Name": "attrs",
+                            "Version": "18.2.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/attrs@18.2.0#requirements.txt"
+                        },
+                        {
+                            "Name": "chardet",
+                            "Version": "3.0.4",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/chardet@3.0.4#requirements.txt"
+                        },
+                        {
+                            "Name": "hiredis",
+                            "Version": "0.3.1",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/hiredis@0.3.1#requirements.txt"
+                        },
+                        {
+                            "Name": "idna",
+                            "Version": "2.8",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/idna@2.8#requirements.txt"
+                        },
+                        {
+                            "Name": "jinja2",
+                            "Version": "2.10",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/jinja2@2.10#requirements.txt"
+                        },
+                        {
+                            "Name": "markupsafe",
+                            "Version": "1.1.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/markupsafe@1.1.0#requirements.txt"
+                        },
+                        {
+                            "Name": "multidict",
+                            "Version": "4.5.2",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/multidict@4.5.2#requirements.txt"
+                        },
+                        {
+                            "Name": "psycopg2",
+                            "Version": "2.7.6.1",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/psycopg2@2.7.6.1#requirements.txt"
+                        },
+                        {
+                            "Name": "pyyaml",
+                            "Version": "3.13",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/pyyaml@3.13#requirements.txt"
+                        },
+                        {
+                            "Name": "trafaret",
+                            "Version": "1.2.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/trafaret@1.2.0#requirements.txt"
+                        },
+                        {
+                            "Name": "trafaret-config",
+                            "Version": "2.0.2",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/trafaret-config@2.0.2#requirements.txt"
+                        },
+                        {
+                            "Name": "yarl",
+                            "Version": "1.3.0",
+                            "FilePath": "requirements.txt",
+                            "PURL": "pkg:pypi/yarl@1.3.0#requirements.txt"
+                        }
+                    ]
+                }
+            ]
+        },
+        "FilesInsight": []
+    },
+    "VulnerabilityReport": {
+        "Status": "52 vulnerabilities found!",
+        "details": [
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-5h86-8mv2-jq9f)",
+                "qid": 997011,
+                "cveids": [
+                    "CVE-2024-23334"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.5",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "7.0"
+                },
+                "qdsScore": 95,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.9.2",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473979",
+                "lastFound": "1785148473979",
+                "published": 1706711171000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "activeAttacks": true,
+                    "highLateralMovement": true,
+                    "malware": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.9.2 Python requirements.txt"
+            },
+            {
+                "title": "Python (pip) Security Update for PyYAML (GHSA-8q59-q68h-6hv4)",
+                "qid": 980646,
+                "cveids": [
+                    "CVE-2020-14343"
+                ],
+                "cvssInfo": {
+                    "baseScore": "10.0",
+                    "temporalScore": "7.8",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "9.8",
+                    "temporalScore": "8.8"
+                },
+                "qdsScore": 72,
+                "severity": 5,
+                "customerSeverity": 5,
+                "risk": 50,
+                "software": [
+                    {
+                        "name": "pyyaml",
+                        "version": "3.13",
+                        "fixVersion": "5.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473975",
+                "lastFound": "1785148473975",
+                "published": 1647355375000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "denialOfService": true,
+                    "easyExploit": true,
+                    "highDataLoss": true,
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\nPyYAML 3.13 5.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (pip) Security Update for pyyaml (GHSA-rprw-h62v-c2w7)",
+                "qid": 980984,
+                "cveids": [
+                    "CVE-2017-18342"
+                ],
+                "cvssInfo": {
+                    "baseScore": "7.5",
+                    "temporalScore": "5.5",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "9.8",
+                    "temporalScore": "8.5"
+                },
+                "qdsScore": 65,
+                "severity": 5,
+                "customerSeverity": 5,
+                "risk": 50,
+                "software": [
+                    {
+                        "name": "pyyaml",
+                        "version": "3.13",
+                        "fixVersion": "5.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473995",
+                "lastFound": "1785148473995",
+                "published": 1647355380000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\nPyYAML 3.13 5.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-gfw2-4jvh-wgfg)",
+                "qid": 995939,
+                "cveids": [
+                    "CVE-2023-47627"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.3",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.7"
+                },
+                "qdsScore": 42,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.8.6",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473977",
+                "lastFound": "1785148473977",
+                "published": 1700141154000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.8.6 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for idna (GHSA-jjg7-2v4v-x38h)",
+                "qid": 998062,
+                "cveids": [
+                    "CVE-2024-3651"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.3",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.7"
+                },
+                "qdsScore": 42,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "idna",
+                        "version": "2.8",
+                        "fixVersion": "3.7",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473979",
+                "lastFound": "1785148473979",
+                "published": 1713187606000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\nidna 2.8 3.7 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-45c4-8wx5-qw6w)",
+                "qid": 994166,
+                "cveids": [
+                    "CVE-2023-37276",
+                    "CVE-2023-30589"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.2",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.7"
+                },
+                "qdsScore": 42,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.8.5",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473977",
+                "lastFound": "1785148473977",
+                "published": 1690208111000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.8.5 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-q3qx-c6g2-7pw2)",
+                "qid": 996077,
+                "cveids": [
+                    "CVE-2023-49081"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.3",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.8"
+                },
+                "qdsScore": 37,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.9.0",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473978",
+                "lastFound": "1785148473978",
+                "published": 1701173733000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.9.0 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for jinja2 (GHSA-h5c8-rqwp-cp95)",
+                "qid": 996669,
+                "cveids": [
+                    "CVE-2024-22195"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.3",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "6.1",
+                    "temporalScore": "5.5"
+                },
+                "qdsScore": 37,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "jinja2",
+                        "version": "2.10",
+                        "fixVersion": "3.1.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473979",
+                "lastFound": "1785148473979",
+                "published": 1705323232000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\njinja2 2.10 3.1.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (pip) Security Update for jinja2 (GHSA-g3rq-g295-4j3m)",
+                "qid": 982900,
+                "cveids": [
+                    "CVE-2020-28493"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.0",
+                    "temporalScore": "3.9",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.8"
+                },
+                "qdsScore": 37,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "jinja2",
+                        "version": "2.10",
+                        "fixVersion": "2.11.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473976",
+                "lastFound": "1785148473976",
+                "published": 1647355411000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\njinja2 2.10 2.11.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-8qpw-xqxj-h4r2)",
+                "qid": 997007,
+                "cveids": [
+                    "CVE-2024-23829"
+                ],
+                "cvssInfo": {
+                    "baseScore": "7.5",
+                    "temporalScore": "5.9",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "6.5",
+                    "temporalScore": "5.9"
+                },
+                "qdsScore": 36,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.9.2",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473979",
+                "lastFound": "1785148473979",
+                "published": 1706711170000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.9.2 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-qvrw-v9rv-5rjx)",
+                "qid": 996079,
+                "cveids": [
+                    "CVE-2023-49082"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.3",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.8"
+                },
+                "qdsScore": 36,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.9.0",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473978",
+                "lastFound": "1785148473978",
+                "published": 1701173734000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.9.0 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-xx9p-xxvh-7g8j)",
+                "qid": 995940,
+                "cveids": [
+                    "CVE-2023-47641"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.3",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "6.5",
+                    "temporalScore": "5.9"
+                },
+                "qdsScore": 36,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.8.0",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473977",
+                "lastFound": "1785148473977",
+                "published": 1700141154000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true,
+                    "publicExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.8.0 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-6mq8-rvhq-8wgg)",
+                "qid": 5006819,
+                "cveids": [
+                    "CVE-2025-69223"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 35,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473982",
+                "lastFound": "1785148473982",
+                "published": 1767701910000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-jg22-mg44-37j8)",
+                "qid": 5013403,
+                "cveids": [
+                    "CVE-2026-34993"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.3",
+                    "temporalScore": "6.4"
+                },
+                "qdsScore": 35,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.0",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473991",
+                "lastFound": "1785148473991",
+                "published": 1780584539000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.0 Python requirements.txt"
+            },
+            {
+                "title": "Python (pip) Security Update for Jinja2 (GHSA-462w-v97r-4m45)",
+                "qid": 981329,
+                "cveids": [
+                    "CVE-2019-10906"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.0",
+                    "temporalScore": "3.7",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "8.6",
+                    "temporalScore": "7.5"
+                },
+                "qdsScore": 35,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "jinja2",
+                        "version": "2.10",
+                        "fixVersion": "2.10.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473976",
+                "lastFound": "1785148473976",
+                "published": 1647355386000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\nJinja2 2.10 2.10.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-5m98-qgg9-wh84)",
+                "qid": 998608,
+                "cveids": [
+                    "CVE-2024-30251"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 35,
+                "severity": 4,
+                "customerSeverity": 4,
+                "risk": 40,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.9.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473980",
+                "lastFound": "1785148473980",
+                "published": 1715002381000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.9.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-g3cq-j2xw-wf74)",
+                "qid": 5013828,
+                "cveids": [
+                    "CVE-2026-54278"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473993",
+                "lastFound": "1785148473993",
+                "published": 1781614065000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for Jinja2 (GHSA-h75v-3vvj-5mfj)",
+                "qid": 998687,
+                "cveids": [
+                    "CVE-2024-34064"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.7"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "jinja2",
+                        "version": "2.10",
+                        "fixVersion": "3.1.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473980",
+                "lastFound": "1785148473980",
+                "published": 1715176529000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\nJinja2 2.10 3.1.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-8495-4g3g-x7pr)",
+                "qid": 5001612,
+                "cveids": [
+                    "CVE-2024-52304"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.10.11",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473980",
+                "lastFound": "1785148473980",
+                "published": 1732110617000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.10.11 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for Jinja2 (GHSA-cpwx-vrp4-4pq7)",
+                "qid": 5003007,
+                "cveids": [
+                    "CVE-2025-27516"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "8.8",
+                    "temporalScore": "7.7"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "jinja2",
+                        "version": "2.10",
+                        "fixVersion": "3.1.6",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473981",
+                "lastFound": "1785148473981",
+                "published": 1741265131000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\nJinja2 2.10 3.1.6 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-g84x-mcqj-x9qq)",
+                "qid": 5006824,
+                "cveids": [
+                    "CVE-2025-69229"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473985",
+                "lastFound": "1785148473985",
+                "published": 1767701913000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-w2fm-2cpv-w7v5)",
+                "qid": 5010214,
+                "cveids": [
+                    "CVE-2026-22815"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473989",
+                "lastFound": "1785148473989",
+                "published": 1775138001000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-c427-h43c-vf67)",
+                "qid": 5010216,
+                "cveids": [
+                    "CVE-2026-34525"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473989",
+                "lastFound": "1785148473989",
+                "published": 1775137995000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-jj3x-wxrx-4x23)",
+                "qid": 5006823,
+                "cveids": [
+                    "CVE-2025-69227"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473984",
+                "lastFound": "1785148473984",
+                "published": 1767701913000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-6jhg-hg63-jvvf)",
+                "qid": 5006822,
+                "cveids": [
+                    "CVE-2025-69228"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473984",
+                "lastFound": "1785148473984",
+                "published": 1767701913000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-54jq-c3m8-4m76)",
+                "qid": 5006825,
+                "cveids": [
+                    "CVE-2025-69226"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 30,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473985",
+                "lastFound": "1785148473985",
+                "published": 1767701913000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-7gpw-8wmc-pm8g)",
+                "qid": 998142,
+                "cveids": [
+                    "CVE-2024-27306"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "6.1",
+                    "temporalScore": "5.3"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.9.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473980",
+                "lastFound": "1785148473980",
+                "published": 1713800097000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.9.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for idna (GHSA-65pc-fj4g-8rjx)",
+                "qid": 5012909,
+                "cveids": [
+                    "CVE-2026-45409"
+                ],
+                "cvssInfo": {
+                    "baseScore": "7.5",
+                    "temporalScore": "5.5",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "idna",
+                        "version": "2.8",
+                        "fixVersion": "3.15",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473990",
+                "lastFound": "1785148473990",
+                "published": 1779287219000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "easyExploit": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\nidna 2.8 3.15 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-hg6j-4rv6-33pg)",
+                "qid": 5013402,
+                "cveids": [
+                    "CVE-2026-47265"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.0",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473991",
+                "lastFound": "1785148473991",
+                "published": 1780584539000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.0 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-p998-jp59-783m)",
+                "qid": 5010206,
+                "cveids": [
+                    "CVE-2026-34515"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473987",
+                "lastFound": "1785148473987",
+                "published": 1775137992000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for jinja2 (GHSA-q2x7-8rv6-6q7h)",
+                "qid": 5002317,
+                "cveids": [
+                    "CVE-2024-56326"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.8",
+                    "temporalScore": "6.8"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "jinja2",
+                        "version": "2.10",
+                        "fixVersion": "3.1.5",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473981",
+                "lastFound": "1785148473981",
+                "published": 1735038671000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\njinja2 2.10 3.1.5 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-m5qp-6w8w-w647)",
+                "qid": 5010207,
+                "cveids": [
+                    "CVE-2026-34516"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473988",
+                "lastFound": "1785148473988",
+                "published": 1775137992000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-xcgm-r5h9-7989)",
+                "qid": 5013839,
+                "cveids": [
+                    "CVE-2026-54274"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473994",
+                "lastFound": "1785148473994",
+                "published": 1781614066000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-hpj7-wq8m-9hgp)",
+                "qid": 5013840,
+                "cveids": [
+                    "CVE-2026-54276"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "6.1",
+                    "temporalScore": "5.3"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473994",
+                "lastFound": "1785148473994",
+                "published": 1781614066000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-4fvr-rgm6-gqmc)",
+                "qid": 5013835,
+                "cveids": [
+                    "CVE-2026-54273"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473993",
+                "lastFound": "1785148473993",
+                "published": 1781614066000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-63hw-fmq6-xxg2)",
+                "qid": 5013836,
+                "cveids": [
+                    "CVE-2026-54277"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 30,
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473994",
+                "lastFound": "1785148473994",
+                "published": 1781614066000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-69f9-5gxw-wvc2)",
+                "qid": 5006818,
+                "cveids": [
+                    "CVE-2025-69224"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "6.5",
+                    "temporalScore": "5.7"
+                },
+                "qdsScore": 30,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473982",
+                "lastFound": "1785148473982",
+                "published": 1767701910000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (pip) Security Update for aiohttp (GHSA-v6wp-4m6f-gcjg)",
+                "qid": 980643,
+                "cveids": [
+                    "CVE-2021-21330"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.8",
+                    "temporalScore": "4.3",
+                    "accessVector": "Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "6.1",
+                    "temporalScore": "5.3"
+                },
+                "qdsScore": 30,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.7.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473976",
+                "lastFound": "1785148473976",
+                "published": 1647355374000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {},
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.7.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-9548-qrrj-x5pj)",
+                "qid": 5004695,
+                "cveids": [
+                    "CVE-2025-53643"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.12.14",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473982",
+                "lastFound": "1785148473982",
+                "published": 1752584552000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.12.14 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-2vrm-gr82-f7m5)",
+                "qid": 5010219,
+                "cveids": [
+                    "CVE-2026-34514"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473989",
+                "lastFound": "1785148473989",
+                "published": 1775137988000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-mqqc-3gqh-h2x8)",
+                "qid": 5006820,
+                "cveids": [
+                    "CVE-2025-69225"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473983",
+                "lastFound": "1785148473983",
+                "published": 1767701913000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-mwh4-6h8g-pg8w)",
+                "qid": 5010203,
+                "cveids": [
+                    "CVE-2026-34519"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473986",
+                "lastFound": "1785148473986",
+                "published": 1775137992000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-9x8q-7h8h-wcw9)",
+                "qid": 5013845,
+                "cveids": [
+                    "CVE-2026-54280"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473994",
+                "lastFound": "1785148473994",
+                "published": 1781614066000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-966j-vmvw-g2g9)",
+                "qid": 5010205,
+                "cveids": [
+                    "CVE-2026-34518"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473986",
+                "lastFound": "1785148473986",
+                "published": 1775137992000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-m6qw-4cw2-hm4m)",
+                "qid": 5013826,
+                "cveids": [
+                    "CVE-2026-50269"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.0",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473992",
+                "lastFound": "1785148473992",
+                "published": 1781614065000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.0 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-2fqr-mr3j-6wp8)",
+                "qid": 5013830,
+                "cveids": [
+                    "CVE-2026-54279"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473993",
+                "lastFound": "1785148473993",
+                "published": 1781614065000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-hcc4-c3v8-rx92)",
+                "qid": 5010208,
+                "cveids": [
+                    "CVE-2026-34513"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473988",
+                "lastFound": "1785148473988",
+                "published": 1775137992000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-4m7w-qmgq-4wj5)",
+                "qid": 5013825,
+                "cveids": [
+                    "CVE-2026-54275"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "7.5",
+                    "temporalScore": "6.5"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.14.1",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473991",
+                "lastFound": "1785148473991",
+                "published": 1781614065000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.14.1 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-3wq7-rqq7-wx6j)",
+                "qid": 5010212,
+                "cveids": [
+                    "CVE-2026-34517"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473988",
+                "lastFound": "1785148473988",
+                "published": 1775137990000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-63hf-3vf5-4wqf)",
+                "qid": 5010220,
+                "cveids": [
+                    "CVE-2026-34520"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "9.1",
+                    "temporalScore": "7.9"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.4",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473990",
+                "lastFound": "1785148473990",
+                "published": 1775137998000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.4 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-fh55-r93g-j68g)",
+                "qid": 5006821,
+                "cveids": [
+                    "CVE-2025-69230"
+                ],
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "5.3",
+                    "temporalScore": "4.6"
+                },
+                "qdsScore": 20,
+                "severity": 2,
+                "customerSeverity": 2,
+                "risk": 20,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.13.3",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473983",
+                "lastFound": "1785148473983",
+                "published": 1767701913000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.13.3 Python requirements.txt"
+            },
+            {
+                "title": "Python (Pip) Security Update for aiohttp (GHSA-pjjw-qhg8-p2p9)",
+                "qid": 996082,
+                "cvssInfo": {
+                    "baseScore": "5.4",
+                    "temporalScore": "4.0",
+                    "accessVector": "Adjacent Network"
+                },
+                "cvss3Info": {
+                    "baseScore": "8.6",
+                    "temporalScore": "7.5"
+                },
+                "severity": 3,
+                "customerSeverity": 3,
+                "risk": 30,
+                "software": [
+                    {
+                        "name": "aiohttp",
+                        "version": "3.5.3",
+                        "fixVersion": "3.8.6",
+                        "packagePath": "requirements.txt"
+                    }
+                ],
+                "category": "SCA",
+                "firstFound": "1785148473978",
+                "lastFound": "1785148473978",
+                "published": 1701173734000,
+                "typeDetected": "CONFIRMED",
+                "threatIntel": {
+                    "highLateralMovement": true
+                },
+                "result": "#table cols=\"5\"\nPackage Installed_Version Required_Version Language Install_Path\naiohttp 3.5.3 3.8.6 Python requirements.txt"
+            }
+        ],
+        "vulnSummary": {
+            "confirmed": {
+                "sev2Count": 19,
+                "sev3Count": 28,
+                "sev4Count": 3,
+                "sev5Count": 2
+            },
+            "potential": {},
+            "patchAvailability": {
+                "confirmed": {
+                    "sev2Count": 19,
+                    "sev3Count": 28,
+                    "sev4Count": 3,
+                    "sev5Count": 2
+                },
+                "potential": {}
+            }
+        }
+    },
+    "PolicyEvaluation": {}
+}
