@@ -1,0 +1,8 @@
+{
+  "imageId": "alpine:3.12",
+  "patchedImage": "alpine:3.12-patched",
+  "totalFixed": 1,
+  "fixedPackages": [
+    {"name":"zlib","installedVersion":"1.2.12-r0.x86__64","fixedVersion":"1.2.12-r2","vulnerabilityID":"503674"}
+  ]
+}
