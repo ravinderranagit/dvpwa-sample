@@ -1,0 +1,29 @@
+<html><head><style>
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; }
+h2 { color: #1c3f76; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background-color: #1c3f76; color: white; }
+.summary { background: #f4f6fa; padding: 12px; border-radius: 6px; margin-bottom: 16px; }
+a.download { display: inline-block; margin-top: 16px; padding: 8px 16px; background: #1c3f76; color: white; text-decoration: none; border-radius: 4px; }
+</style></head><body>
+<h2>Copa OS Patch Report</h2>
+<div class="summary">
+  <b>Image:</b> python:alpine3.12<br/>
+  <b>Build:</b> #153<br/>
+  <b>Packages patched:</b> 9
+</div>
+<table>
+<tr><th>Package</th><th>Installed Version</th><th>Fixed Version</th><th>CVE / QID</th></tr>
+<tr><td>libcrypto1.1</td><td>1.1.1k-r0.x86_64</td><td>1.1.1n-r0</td><td>500500, 500499</td></tr>
+<tr><td>libssl1.1</td><td>1.1.1k-r0.x86_64</td><td>1.1.1n-r0</td><td>500500, 500499</td></tr>
+<tr><td>expat</td><td>2.2.9-r1.x86_64</td><td>2.2.10-r0</td><td>500177, 500179, 500178</td></tr>
+<tr><td>zlib</td><td>1.2.11-r3.x86_64</td><td>1.2.12-r2</td><td>503674, 500831</td></tr>
+<tr><td>apk-tools</td><td>2.10.6-r0.x86_64</td><td>2.10.7-r0</td><td>500028</td></tr>
+<tr><td>busybox</td><td>1.31.1-r20.x86_64</td><td>1.31.1-r22</td><td>500083, 500082</td></tr>
+<tr><td>ncurses-libs</td><td>6.2_p20200523-r0.x86_64</td><td>6.2_p20200523-r1</td><td>500419</td></tr>
+<tr><td>ncurses-terminfo-base</td><td>6.2_p20200523-r0.x86_64</td><td>6.2_p20200523-r1</td><td>500419</td></tr>
+<tr><td>xz-libs</td><td>5.2.5-r0.x86_64</td><td>5.2.5-r1</td><td>500827</td></tr>
+</table>
+<a class="download" href="http://54.147.250.119/job/dvwa-patch-pipeline/153/artifact/python-alpine3.12-patched.Dockerfile">Download patched Dockerfile</a>
+</body></html>
