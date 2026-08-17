@@ -1,0 +1,21 @@
+<html><head><style>
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; }
+h2 { color: #1c3f76; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background-color: #1c3f76; color: white; }
+.summary { background: #f4f6fa; padding: 12px; border-radius: 6px; margin-bottom: 16px; }
+a.download { display: inline-block; margin-top: 16px; padding: 8px 16px; background: #1c3f76; color: white; text-decoration: none; border-radius: 4px; }
+</style></head><body>
+<h2>Copa OS Patch Report</h2>
+<div class="summary">
+  <b>Image:</b> alpine:3.12<br/>
+  <b>Build:</b> #149<br/>
+  <b>Packages patched:</b> 1
+</div>
+<table>
+<tr><th>Package</th><th>Installed Version</th><th>Fixed Version</th><th>CVE / QID</th></tr>
+<tr><td>zlib</td><td>1.2.12-r0.x86_64</td><td>1.2.12-r2</td><td>503674</td></tr>
+</table>
+<a class="download" href="http://54.147.250.119/job/dvwa-patch-pipeline/149/artifact/alpine-3.12-patched.Dockerfile">Download patched Dockerfile</a>
+</body></html>
